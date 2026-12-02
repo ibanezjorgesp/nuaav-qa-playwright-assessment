@@ -1,5 +1,5 @@
 ﻿Markdown
-# Nuaav QA Playwright Assessment
+# QA Playwright Assessment
 
 Automated UI testing suite for [SauceDemo](https://www.saucedemo.com) built with **Python 3.12**, **pytest**, and **Playwright**, structured using the **Page Object Model (POM)** pattern.
 
